@@ -1,0 +1,29 @@
+.idea/
+.venv/
+__pycache__/
+build/
+dist/
+modele_ocr/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.vscode/
+htmlcov/
+*.egg-info/
+.coverage
+*.pyc
+*.pyo
+*.pyd
+*.log
+Thumbs.db
+tmp_*.png
+
+# Local runtime files
+configuration.json
+historia.json
+
+# Optional local media
+assets/przyklad.png
+assets/biezacy_ekran_gry.png
+assets/biezacy_licznik_ocr.png
+assets/debug_donut_360.png
