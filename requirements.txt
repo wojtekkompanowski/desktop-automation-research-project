@@ -8,4 +8,4 @@ PyAutoGUI==0.9.54
 PyGetWindow==0.0.9
 pynput==1.8.2
 pywin32==311
-torch==2.12.0
+torch==2.12.1
