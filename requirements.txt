@@ -1,4 +1,4 @@
-customtkinter==5.2.2
+customtkinter==6.0.0
 easyocr==1.7.2
 mss==10.2.0
 numpy==2.4.4
